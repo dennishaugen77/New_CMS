@@ -15,15 +15,15 @@
       <span>{{ data.id | toFullUri }}</span>
     </div>
   </div>
-  <h2>{{ data.type | transactionTypeLabel | uppercase }}</h2>
+  <h2>{{ data.type | transactionDispatchLabel | uppercase }}</h2>
   <p>We are sending you the material indicated here. Upon receiving the specimens/data, please sign and return one copy of this form to the above address<ng-container *ngIf="data.localHandlerEmail"> or email to {{ data.localHandlerEmail }}</ng-container>. This form, along with the attachments, constitutes the full loan agreement.</p>
   <p>Please reference the identifier {{ data.id | toFullUri }} in all correspondence related to this material.</p>
   <p>Please cite specimens/data using their unique identifiers and inform us about publications based on this material. If you image (photograph, scan) the specimens, send the digital files to us by email. See attachments for more information.</p>
-  <p>All {{ data.type | transactionTypeLabel }}s are governed by our terms and conditions as outlined in the attached documents. </p>
+  <p>All {{ data.type | transactionDispatchLabel }}s are governed by our terms and conditions as outlined in the attached documents. </p>
   <h4>Attached documents:</h4>
   <div style="display: grid; grid-template-columns: 50% 50%">
     <div>
-      [&nbsp;&nbsp;]&nbsp;&nbsp; {{ data.type | transactionTypeLabel | titlecase }} terms<br>
+      [&nbsp;&nbsp;]&nbsp;&nbsp; {{ data.type | transactionDispatchLabel | titlecase }} terms<br>
       [&nbsp;&nbsp;]&nbsp;&nbsp; Additional loan terms<br>
       [&nbsp;&nbsp;]&nbsp;&nbsp; Specimen data (printout or file by email)<br>
       [&nbsp;&nbsp;]&nbsp;&nbsp; Permits
@@ -60,7 +60,7 @@
     </div>
     <div>
       <h4>
-        {{ data.type | transactionTypeLabel | titlecase }} ID: {{ data.id | toFullUri }}
+        {{ data.type | transactionDispatchLabel | titlecase }} ID: {{ data.id | toFullUri }}
         <ng-container *ngIf="data.dueDate"><br>Due date: {{ data.dueDate | date:'dd MMMM Y' }}</ng-container>
       </h4>
       <div *ngIf="data.localHandler || data.localHandlerEmail" class="multi-line content-block">
@@ -87,7 +87,7 @@
   </div>
   <hr>
   <div class="avoid-page-break">
-    <p>Material received in good condition. We commit to the {{ data.type | transactionTypeLabel }} terms.</p>
+    <p>Material received in good condition. We commit to the {{ data.type | transactionDispatchLabel }} terms.</p>
     <div class="signature-space"></div>
     <div style="display: grid; grid-template-columns: 35% 35% 15% 15%">
       <span>Recipient name</span>
