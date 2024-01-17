@@ -14,7 +14,7 @@ import { TransactionDispatchLabelPipe } from '../transaction-dispatch-label.pipe
   templateUrl: './transaction-dispatch-sheet.html'
 })
 export class TransactionDispatchSheetComponent implements ComponentWithContext {
-  @Input() context?: TransactionSheetContext;
+  @Input({ required: true }) context!: TransactionSheetContext;
 
   get data(): SpecimenTransaction {
     return this.context!.data;
