@@ -1,7 +1,7 @@
 {
-  "name": "utils",
+  "name": "shared-utils",
   "$schema": "../../../node_modules/nx/schemas/project-schema.json",
-  "sourceRoot": "libs/shared/utils/src",
+  "sourceRoot": "libs/shared/models/src",
   "projectType": "library",
   "targets": {
     "lint": {
@@ -10,9 +10,9 @@
     },
     "test": {
       "executor": "@nx/jest:jest",
-      "outputs": ["{workspaceRoot}/coverage/libs/utils"],
+      "outputs": ["{workspaceRoot}/coverage/libs/shared/utils"],
       "options": {
-        "jestConfig": "libs/utils/jest.config.ts"
+        "jestConfig": "libs/shared/utils/jest.config.ts"
       }
     }
   },
